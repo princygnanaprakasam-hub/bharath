@@ -1,0 +1,464 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bhrath Ganesh | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0b1020;
+    color: white;
+}
+
+header {
+    background: #11182d;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #00e5ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #00e5ff;
+}
+
+section {
+    padding: 85px 10%;
+}
+
+.home {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.home-content {
+    max-width: 650px;
+}
+
+.home h1 {
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+.home h1 span {
+    color: #00e5ff;
+}
+
+.home h2 {
+    color: #a6b0ca;
+    font-size: 23px;
+}
+
+.home p {
+    color: #b5bfd5;
+    margin-top: 20px;
+    line-height: 1.8;
+}
+
+.profile {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    background: linear-gradient(135deg,#00e5ff,#7c4dff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #10182c;
+    font-size: 65px;
+    font-weight: bold;
+    border: 8px solid #273450;
+    flex-shrink: 0;
+}
+
+.btn {
+    display: inline-block;
+    background: #00e5ff;
+    color: #07111f;
+    padding: 12px 25px;
+    margin-top: 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.heading {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 35px;
+    color: #00e5ff;
+}
+
+.about p {
+    text-align: center;
+    color: #c3cce0;
+    line-height: 2;
+    max-width: 850px;
+    margin: auto;
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+.card {
+    background: #151f38;
+    padding: 30px 20px;
+    border-radius: 15px;
+    text-align: center;
+    border: 1px solid #293854;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #00e5ff;
+}
+
+.card h3 {
+    color: #00e5ff;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #b5bfd5;
+}
+
+.education-box, .internship-box {
+    max-width: 750px;
+    margin: auto;
+    background: #151f38;
+    padding: 30px;
+    border-radius: 15px;
+    border-left: 5px solid #00e5ff;
+}
+
+.education-box h3, .internship-box h3 {
+    color: #00e5ff;
+    margin-bottom: 12px;
+}
+
+.education-box p, .internship-box p {
+    color: #c3cce0;
+    line-height: 1.9;
+}
+
+.project-box {
+    max-width: 750px;
+    margin: auto;
+    background: #151f38;
+    padding: 35px;
+    border-radius: 15px;
+    text-align: center;
+    border: 1px solid #293854;
+}
+
+.project-box .emoji {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.project-box h3 {
+    color: #00e5ff;
+    margin-bottom: 15px;
+}
+
+.project-box p {
+    color: #c3cce0;
+    line-height: 1.8;
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    color: #c3cce0;
+    margin: 12px;
+}
+
+.contact a {
+    color: #00e5ff;
+}
+
+footer {
+    background: #11182d;
+    text-align: center;
+    padding: 20px;
+    color: #aab5ce;
+}
+
+@media(max-width:800px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .home h1 {
+        font-size: 36px;
+    }
+
+    .profile {
+        width: 190px;
+        height: 190px;
+        font-size: 48px;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 65px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">BG.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#internship">Internship</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section class="home" id="home">
+
+    <div class="home-content">
+        <h2>Hello, I'm</h2>
+
+        <h1>Bhrath <span>Ganesh</span></h1>
+
+        <h2>Python Developer | Web Developer</h2>
+
+        <p>
+            I am a B.Tech Artificial Intelligence and Data Science
+            student passionate about Python programming,
+            web development and modern technologies.
+            I enjoy creating innovative projects and learning
+            new technical skills.
+        </p>
+
+        <a href="#contact" class="btn">Contact Me</a>
+    </div>
+
+    <div class="profile">BG</div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+    <h2 class="heading">About Me</h2>
+
+    <p>
+        My name is Bhrath Ganesh. I am pursuing B.Tech
+        in Artificial Intelligence and Data Science at
+        RVS College of Engineering and Technology.
+
+        I am interested in Python programming, web development
+        and data science. I enjoy developing websites,
+        exploring new technologies and building useful
+        real-world applications.
+    </p>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+
+    <h2 class="heading">My Skills</h2>
+
+    <div class="skills-container">
+
+        <div class="card">
+            <h3>Python</h3>
+            <p>
+                Knowledge of Python programming,
+                logical thinking and problem solving.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>
+                Interested in creating responsive
+                and attractive websites.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>NumPy</h3>
+            <p>
+                Working with numerical computing,
+                arrays and data operations.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+
+    <h2 class="heading">Education</h2>
+
+    <div class="education-box">
+
+        <h3>B.Tech - Artificial Intelligence and Data Science</h3>
+
+        <p>
+            College: RVS College of Engineering and Technology
+            <br>
+            Duration: 2024 - 2028
+            <br>
+            Status: Currently Pursuing
+        </p>
+
+    </div>
+
+</section>
+
+<!-- INTERNSHIP -->
+<section id="internship">
+
+    <h2 class="heading">Internship</h2>
+
+    <div class="internship-box">
+
+        <h3>Python Full Stack Internship</h3>
+
+        <p>
+            Internship Domain: Python Full Stack Development
+            <br>
+            Learning and gaining practical experience in
+            Python-based application development,
+            frontend technologies and backend development.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- PROJECT -->
+<section id="projects">
+
+    <h2 class="heading">My Projects</h2>
+
+    <div class="project-box">
+
+        <div class="emoji">🍔</div>
+
+        <h3>Food Delivery Website</h3>
+
+        <p>
+            A food delivery website designed to help customers
+            explore different food varieties, view menus and
+            order food online.
+
+            The project focuses on creating a simple,
+            user-friendly and convenient online food
+            ordering experience.
+        </p>
+
+        <a href="#" class="btn">View Project</a>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+    <h2 class="heading">Contact Me</h2>
+
+    <p>Let's connect and build something amazing together!</p>
+
+    <p>Email: Add your email address here</p>
+
+    <p>GitHub: Add your GitHub profile link here</p>
+
+    <p>LinkedIn: Add your LinkedIn profile link here</p>
+
+</section>
+
+<footer>
+    <p>
+        © <span id="year"></span> Bhrath Ganesh.
+        All Rights Reserved.
+    </p>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>
